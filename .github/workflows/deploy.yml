@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Tests (logic: four filters, price floor, data loading)
+      - name: "Tests: four filters, price floor, data loading"
         run: npm test
       - name: Accuracy against hand-labelled pairs
         run: npm run accuracy
