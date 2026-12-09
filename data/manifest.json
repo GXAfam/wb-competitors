@@ -1,0 +1,16 @@
+{
+  "files": [
+    "gold/gold-blind-labeller-2.csv",
+    "gold/gold-blind-labeller.csv",
+    "prices/prices_2026-12-03.csv",
+    "prices/prices_2026-12-04.csv",
+    "prices/prices_2026-12-05.csv",
+    "prices/prices_2026-12-06.csv",
+    "prices/prices_2026-12-07.csv",
+    "products.csv",
+    "search/search_2026-12-03.csv",
+    "search/search_2026-12-07.csv"
+  ],
+  "builtAt": "2026-12-09 13:49 UTC",
+  "commit": ""
+}

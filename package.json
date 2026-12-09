@@ -1,0 +1,19 @@
+{
+  "name": "wb-competitors",
+  "version": "1.0.0",
+  "description": "Wildberries competitors screen: who is a real competitor for each product and what to do today, never below the price floor.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/",
+    "manifest": "node scripts/build-manifest.mjs",
+    "demo-data": "node scripts/generate-demo-data.mjs",
+    "accuracy": "node scripts/accuracy-report.mjs",
+    "build": "npm run manifest && node scripts/build-site.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

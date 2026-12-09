@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>WB մրցակիցներ — ինչ անել այսօր</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <strong>WB մրցակիցներ</strong>
+      <span class="muted" id="subtitle">բեռնվում է…</span>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="today" aria-selected="true">Այսօր</button>
+      <button role="tab" data-tab="accuracy" aria-selected="false">Ճշտություն</button>
+      <button role="tab" data-tab="data" aria-selected="false">Տվյալներ և կանոններ</button>
+    </nav>
+    <label class="date-pick">
+      <span class="muted">Օր</span>
+      <select id="date"></select>
+    </label>
+  </header>
+
+  <main>
+    <section id="tab-today" class="tab">
+      <div class="kpis" id="kpis"></div>
+      <div class="split">
+        <aside class="list-pane">
+          <div class="list-tools">
+            <input id="search" type="search" placeholder="Փնտրել ապրանք կամ արտիկուլ" autocomplete="off">
+            <div class="chips" id="chips"></div>
+          </div>
+          <ol class="items" id="items"></ol>
+        </aside>
+        <article class="detail-pane" id="detail" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section id="tab-accuracy" class="tab" hidden></section>
+    <section id="tab-data" class="tab" hidden></section>
+  </main>
+
+  <template id="empty-detail">
+    <div class="empty">Ընտրիր ապրանք ձախ ցանկից։ Ցանկը դասավորված է ըստ վտանգված գումարի՝ ամենակարևորը վերևում։</div>
+  </template>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
