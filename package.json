@@ -5,7 +5,7 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "test": "node --test tests/",
+    "test": "node --test \"tests/*.test.js\"",
     "manifest": "node scripts/build-manifest.mjs",
     "demo-data": "node scripts/generate-demo-data.mjs",
     "accuracy": "node scripts/accuracy-report.mjs",
